@@ -1,0 +1,6 @@
+{
+  "name": "C Console Workbench",
+  "description": "Interactive C11 menu-driven console calculator and unit converter with input validation and annotated source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
